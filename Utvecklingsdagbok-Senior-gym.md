@@ -1,23 +1,23 @@
-2018-01-26
-# Vad har jag gjort idag?
+# 2018-01-26
+## Vad har jag gjort idag?
 Idag har jag fått en bra grund för vidare utveckling och fixat ett stabilt gridsystem.
-# Vad har gått bra?
+## Vad har gått bra?
 Det mesta har fungerat utan vidare problem.
-# Vad har gått mindre bra?
+## Vad har gått mindre bra?
 Jag hade problem med att komma ihåg hur css fungerar.
-# Vad ska jag göra nästa vecka?
+## Vad ska jag göra nästa vecka?
 Fortsätta med att göra klart huvudsidan med alla features jag vill ha med.
 
-2018-01-17
+# 2018-01-17
 
-# Vad har jag gjort? 
+## Vad har jag gjort? 
 Idag har jag skapat mappstruktur och börjat förstå github.
 
-# Vad har gått bra?
+## Vad har gått bra?
 Jag har inte stött på några problem.
 
-# Vad har gått mindre bra? 
+## Vad har gått mindre bra? 
 Att det blev stressigt i slutet och jag hann knappt med att göra gridsystem.
 
-# Vad ska jag göra nästa vecka?
+## Vad ska jag göra nästa vecka?
 Jag ska börja på min huvudsida.
