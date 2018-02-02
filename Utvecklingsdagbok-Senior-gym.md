@@ -10,14 +10,14 @@ Fortsätta med att göra klart huvudsidan med alla features jag vill ha med.
 
 2018-01-17
 
-#Vad har jag gjort? 
+# Vad har jag gjort? 
 Idag har jag skapat mappstruktur och börjat förstå github.
 
-#Vad har gått bra?
+# Vad har gått bra?
 Jag har inte stött på några problem.
 
-#Vad har gått mindre bra? 
+# Vad har gått mindre bra? 
 Att det blev stressigt i slutet och jag hann knappt med att göra gridsystem.
 
-#Vad ska jag göra nästa vecka?
+# Vad ska jag göra nästa vecka?
 Jag ska börja på min huvudsida.
