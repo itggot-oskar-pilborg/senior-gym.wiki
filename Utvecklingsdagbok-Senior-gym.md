@@ -1,3 +1,13 @@
+# 2018-02-02
+## Vad har jag gjort idag?
+Idag har jag suttit och haft panik på css och hjälpt min bänkkamrat med css. Har även jobbat lite med sidans utseende.
+## Vad har gått bra?
+HTML koden har gått utan problem.
+## Vad har gått mindre bra?
+CSS
+## Vad ska jag göra nästa vecka?
+Jag ska göra det jag hade tänkt göra idag.
+
 # 2018-01-26
 ## Vad har jag gjort idag?
 Idag har jag fått en bra grund för vidare utveckling och fixat ett stabilt gridsystem.
