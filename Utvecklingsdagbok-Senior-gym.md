@@ -1,3 +1,13 @@
+# 2018-02-09
+## Vad har jag gjort idag?
+Typ inget jag hade ingen motivation och ingenting fungerade som jag ville.
+## Vad har gått bra?
+Inget
+## Vad har gått mindre bra?
+Resten
+## Vad ska jag göra nästa gång?
+Det jag skulle gjort för två veckor sedan.
+
 # 2018-02-02
 ## Vad har jag gjort idag?
 Idag har jag suttit och haft panik på css och hjälpt min bänkkamrat med css. Har även jobbat lite med sidans utseende.
