@@ -1,3 +1,13 @@
+#2018-03-02
+##Vad har jag gjort idag?
+Lagt till en knapp. Suttit och haft problem med CSS.
+##Vad har gått bra? 
+Jag fick min knapp.
+##Vad har gått mindre bra?
+Css
+##Vad ska jag göra nästa gång?
+Nada projektet är slut.
+
 # 2018-02-09
 ## Vad har jag gjort idag?
 Typ inget jag hade ingen motivation och ingenting fungerade som jag ville.
