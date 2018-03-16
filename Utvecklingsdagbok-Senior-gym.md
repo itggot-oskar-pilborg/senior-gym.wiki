@@ -1,11 +1,20 @@
-#2018-03-02
-##Vad har jag gjort idag?
+# 2018-03-16
+## Vad har jag gjort idag? 
+Jag har ändrat mycket med utseendet och börjat lägga till mer content.
+## Vad har gått bra? 
+Med hjälp av min bänkkamrat har jag kunnat lösa många av mina problem som jag stötte på.
+## Vad har gått mindre bra? 
+Det var mycket problem att få webbserver delen av testningen av sidan på mobilen.
+## Vad ska jag göra nästa gång? 
+Nästa gång ska jag fixa allt mitt content. 
+# 2018-03-02
+## Vad har jag gjort idag?
 Lagt till en knapp. Suttit och haft problem med CSS.
-##Vad har gått bra? 
+## Vad har gått bra? 
 Jag fick min knapp.
-##Vad har gått mindre bra?
+## Vad har gått mindre bra?
 Css
-##Vad ska jag göra nästa gång?
+## Vad ska jag göra nästa gång?
 Nada projektet är slut.
 
 # 2018-02-09
